@@ -1,0 +1,22 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Data and large files
+data/
+*.tgz
+*.pth
+
+# Docker
+*.tar
+.Dockerfile.swp
+
+# VSCode
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,8 @@
+numpy
+open3d
+torch
+torchvision
+matplotlib
+networkx
+scikit-learn
+
